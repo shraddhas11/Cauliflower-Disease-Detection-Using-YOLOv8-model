@@ -1,0 +1,1 @@
+# Cauliflower-Disease-Detection-Using-YOLOv8-model
